@@ -1,0 +1,18 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+           <app-movie-form
+           (emitNewMovie)="newMOvie($event)"
+           (emitUpdateMovie)="onUpdate($event)">
+
+           </app-movie-form>  
+        </div>
+        <div class="col-md-4 mb-4" *ngFor="let movieObj of movieArr ; trackBy : trackById">
+            <app-movie-card
+            [movie]="movieObj">
+
+            </app-movie-card>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,44 @@
+<form #movieForm="ngForm"
+    (ngSubmit)="onMovieAdd()">
+    <div class="form-group">
+        <label for="title">Movie Title</label>
+        <input type="text"
+        required
+        class="form-control"
+        ngModel
+        name="title"
+        #title="ngModel">
+
+        <strong class="text-danger" *ngIf="title.touched && title.hasError('required')">
+            Title has Required Field
+        </strong>
+    </div>
+
+    <div class="form-group">
+        <label for="overview">Movie overview</label>
+        <input type="text"
+        required
+        class="form-control"
+        ngModel
+        name="overview"
+        #overview="ngModel">
+
+        <strong class="text-danger" *ngIf="overview.touched && overview.hasError('required')">
+            overview has Required Field
+        </strong>
+    </div>
+
+    <div class="form-group">
+        <label for="poster_path">Movie Image</label>
+        <input type="text"
+        required
+        class="form-control"
+        ngModel
+        name="poster_path"
+        #poster_path="ngModel">
+    </div>
+
+    <button *ngIf="!isInEditMode" class="btn btn-primary btn-block" [disabled]="movieForm.invalid">Add MOvie</button>
+    <button *ngIf="isInEditMode" type="button" class="btn btn-warning btn-block" (click)="onUpdate()">Update Movie</button>
+</form>
+

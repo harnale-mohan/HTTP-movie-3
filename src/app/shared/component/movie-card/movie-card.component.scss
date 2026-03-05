@@ -1,0 +1,62 @@
+
+
+.example-card {
+  max-width: 300px;
+  margin: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.example-card img {
+  height: 200px;          
+  object-fit: cover;    
+  border-radius: 0;
+}
+
+
+.example-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+mat-card-header {
+  padding: 10px 16px 0 16px;
+  align-items: flex-start;
+}
+
+
+.example-header-image {
+  display: none;
+}
+
+
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 100%;
+}
+
+
+mat-card-content p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  max-height: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+mat-card-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 16px 16px;
+}
+
+mat-card-actions button {
+  flex: 1;
+  margin: 0 5px;
+}

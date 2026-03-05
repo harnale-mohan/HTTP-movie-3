@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  BASE_URL : 'https://movie-task-b39cd-default-rtdb.firebaseio.com'
 };

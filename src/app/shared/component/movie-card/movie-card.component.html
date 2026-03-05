@@ -1,0 +1,18 @@
+<mat-card class="example-card ">
+  <mat-card-header>
+    <div class="d-flex justify-content-between">
+    <div mat-card-avatar class="example-header-image"></div>
+    <mat-card-title class="title">{{movie.title}}</mat-card-title>
+    </div>
+  </mat-card-header>
+  <img mat-card-image src="{{movie.poster_path}}" alt="Photo of a Movie">
+  <mat-card-content>
+    <p class="text-warning">
+      {{movie.overview}}
+    </p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-raised-button color="primary" (click)="onEdit(movie)">Edit</button>
+    <button mat-raised-button color="warn" (click)="onRemove(movie.id)">Remove</button>
+  </mat-card-actions>
+</mat-card>
